@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_subscriber_datalines",
+  "source_file": "Задание 1_1.sas",
+  "source_blob_sha": "4f2dcce26ac158019109c0bb181c8afa8cb4bad4",
+  "source_commit": "6387f90775a22a694bdbbe4becde31db74ca1ff6",
+  "notes": "Script run unmodified; autoexec only caps observations."
+}
