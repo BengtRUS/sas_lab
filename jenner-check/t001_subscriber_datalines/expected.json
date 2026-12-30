@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-30T08:33:57.512182Z",
+  "_captured_run_id": "r_874e3de2d622411aafd1555ac4a71b88",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SUBSCRIBER has 5 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

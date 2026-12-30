@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_current_datetime",
+  "source_file": "Задание 3.sas",
+  "source_blob_sha": "3639d1cf6c75d45dce7315161d95cf47d6b4635a",
+  "source_commit": "6387f90775a22a694bdbbe4becde31db74ca1ff6",
+  "notes": "Script run unmodified; autoexec only caps observations."
+}
